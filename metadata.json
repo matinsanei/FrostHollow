@@ -1,0 +1,6 @@
+{
+  "name": "Frosthollow",
+  "description": "An interactive cozy pixel-art winter diorama and ambient couple simulation with pseudo-3D sprite stacking, skating, swinging, kite flying, and campfire nights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
